@@ -1,27 +1,19 @@
-# Hi there, I'm Nakul Dabgar 👋
+# Hi, I'm Nakul Dabgar 👋
 
-## About Me
+**Aspiring Data Analyst | SQL | Power BI | Tableau | Python & Excel**
 
-BCA Graduate (2026) from Indus University, Ahmedabad. Aspiring Data Analyst with a strong foundation in data manipulation, visualization, and statistical analysis.
+I am a BCA graduate from Indus University, Ahmedabad (2026), building practical data analytics skills through guided coursework and hands-on practice.
 
-## Skills
+## Tools and skills
+- **SQL:** MySQL, joins, aggregations, subqueries and relational data analysis (course-guided practice)
+- **Power BI:** dashboard building and data visualization (course-guided projects)
+- **Tableau:** worksheets, dashboards and stories (course-guided projects)
+- **Python:** foundational programming practice; no completed Python data-analysis project claimed
+- **Excel:** coursework and exercises; no standalone Excel analysis project claimed
 
-- **SQL** — Querying and data extraction
-- **Excel** — Data analysis and pivot tables
-- **Python / Pandas** — Data cleaning and analysis
-- **Power BI** — Dashboard creation and visualization
-- **Tableau** — Data storytelling and dashboards
+## Featured portfolio
+- [Data Analytics Portfolio](https://github.com/nakuldabgar1102/data-analytics-portfolio) — documented course-guided SQL, Power BI and Tableau project work.
+- [E-commerce Sales Analysis (SQL)](https://github.com/nakuldabgar1102/data-analytics-portfolio/tree/main/sql/ecommerce-sales-analysis) — sample MySQL schema and analysis queries; local execution validation pending.
 
-## Location
-
-Ahmedabad, India
-
-## Selected Projects
-
-Project links will be added as projects are published.
-
-> **Note:** This profile README repository is used to showcase my work. As I publish new data analytics projects, links will be updated here.
-
----
-
-*Thanks for visiting my profile!*
+## Current focus
+Reviewing and documenting course-guided projects, validating SQL queries, and improving dashboard presentation. I am seeking a Data Analyst internship in Ahmedabad.
